@@ -124,7 +124,7 @@
     "href": "uploading.html#storage",
     "title": "Data uploading",
     "section": "Storage",
-    "text": "Storage\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\nparticipant-ID/eeg/participant-ID_visit-1.eeg\nparticipant-ID/stroop/participant-ID_stroop-1.csv\nparticipant-ID/video/participant-ID-video.mp4\nparticipant-ID/survey/participant-ID-survey.csv",
+    "text": "Storage\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\n\n\nCode\ntwee(\"../data\")\n\n\n-- databases\n-- derivatives\n-- raw_data\n   |__participant-1\n      |__eeg\n         |__participant-1_visit-1.eeg\n      |__stroop\n         |__participant-1_visit-1.csv\n      |__survey\n         |__participant-1-visit-1.qsf\n      |__video\n         |__participant-1_visit-1.mp4\n   |__participant-2\n      |__eeg\n      |__stroop\n      |__survey\n      |__video",
     "crumbs": [
       "Data management",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Data uploading</span>"
