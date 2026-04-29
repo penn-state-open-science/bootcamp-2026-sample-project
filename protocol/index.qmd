@@ -1,8 +1,8 @@
----
-title: "index"
-format: html
----
+# Home
 
 ## About
 
 Welcome to the sample project protocol.
+
+Separate sections describe Recruiting, Visit-day procedures, and Data Management processes.
+These sections may be selected from items in the left column.

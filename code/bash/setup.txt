@@ -1,0 +1,13 @@
+mkdir -p admin analyses data protocol
+
+mkdir -p data/{databases,derivatives,raw_data}
+
+mkdir -p protocol/include/{bib,css,fig,img,pdf,vid}
+
+mkdir -p data/raw_data/participant-1/{eeg,stroop,video,survey}
+mkdir -p data/raw_data/participant-2/{eeg,stroop,video,survey}
+
+touch data/raw_data/participant-1/eeg/participant-1_visit-1.eeg
+touch data/raw_data/participant-1/stroop/participant-1_visit-1.csv
+touch data/raw_data/participant-1/video/participant-1_visit-1.mp4
+touch data/raw_data/participant-1/survey/participant-1-visit-1.qsf

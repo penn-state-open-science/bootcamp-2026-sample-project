@@ -67,12 +67,12 @@
   {
     "objectID": "consent.html",
     "href": "consent.html",
-    "title": "",
+    "title": "Consent",
     "section": "",
-    "text": "Visitconsent.html Code",
+    "text": "About\nThis page describes procedures to be used in requesting consent from research participants.",
     "crumbs": [
       "Visit",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>consent.html</span>"
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
     ]
   },
   {
@@ -124,7 +124,7 @@
     "href": "uploading.html#storage",
     "title": "Data uploading",
     "section": "Storage",
-    "text": "Storage\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\nparticipant-ID/eeg/participant-ID_visit-1.eeg participant-ID/stroop/participant-ID_stroop-1.csv participant-ID/video/participant-ID-video.mp4 participant-ID/survey/participant-ID-survey.csv",
+    "text": "Storage\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\nparticipant-ID/eeg/participant-ID_visit-1.eeg\nparticipant-ID/stroop/participant-ID_stroop-1.csv\nparticipant-ID/video/participant-ID-video.mp4\nparticipant-ID/survey/participant-ID-survey.csv",
     "crumbs": [
       "Data management",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Data uploading</span>"
@@ -172,6 +172,28 @@
     "crumbs": [
       "More",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  },
+  {
+    "objectID": "consent.html#documents",
+    "href": "consent.html#documents",
+    "title": "Consent",
+    "section": "Documents",
+    "text": "Documents\nA PDF format copy of the consent form may be found here.\nPaper copies of blank consent forms may be found in the file drawer in Room 222, Einstein Building.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
+    ]
+  },
+  {
+    "objectID": "consent.html#procedure",
+    "href": "consent.html#procedure",
+    "title": "Consent",
+    "section": "Procedure",
+    "text": "Procedure\nResearcher says:\n\nWelcome to the really awesome study.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
     ]
   }
 ]

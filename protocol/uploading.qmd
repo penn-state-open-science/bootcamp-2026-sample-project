@@ -19,7 +19,7 @@ All data are to be transferred to the lab's project directory on OneDrive.
 
 The organization of the data directories is as follows:
 
-`participant-ID/eeg/participant-ID_visit-1.eeg`
-`participant-ID/stroop/participant-ID_stroop-1.csv`
-`participant-ID/video/participant-ID-video.mp4`
-`participant-ID/survey/participant-ID-survey.csv`
+`participant-ID/eeg/participant-ID_visit-1.eeg` \
+`participant-ID/stroop/participant-ID_stroop-1.csv` \
+`participant-ID/video/participant-ID-video.mp4` \
+`participant-ID/survey/participant-ID-survey.csv` 
