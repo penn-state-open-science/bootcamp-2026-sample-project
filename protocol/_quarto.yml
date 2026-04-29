@@ -1,0 +1,57 @@
+project:
+  type: book
+  output-dir: "."
+
+book:
+  title: "My Excellent Project"
+  author: ["Rick Gilmore", "Alaina Pearce"]
+  chapters:
+    - index.qmd
+    - part: Recruiting
+      chapters:
+      - contacting.qmd
+      - scheduling-confirming.qmd
+    - part: Visit
+      chapters:
+      - arrival.qmd
+      - consent.qmd
+      - testing.qmd
+      - debrief.qmd
+    - part: "Data management"
+      chapters:
+      - uploading.qmd
+      - cleaning.qmd
+    - part: More
+      chapters:
+      - resources.qmd
+  repo-url: https://github.com/penn-state-open-science/bootcamp-2026-sample-project/
+  repo-subdir: protocol
+  repo-actions: [edit, issue]
+  page-footer:
+    background: $theme-psu-pugh-blue
+    left:
+      - text: "© 2026 by Rick Gilmore & Alaina Pearce under CC BY 4.0"
+        href: https://creativecommons.org/licenses/by/4.0/
+    center: 
+      - text: "Built with Quarto"
+        href: https://quarto.org
+knitr:
+  opts_chunk:
+    fig.path: include/fig/ 
+
+format:
+  html:
+    theme: [cosmo, include/css/psu.scss]
+    number-sections: false
+    date-modified: last-modified
+    bibliography:
+      - include/bib/grateful-refs.bib
+    csl: include/bib/apa.csl
+    mainfont: roboto
+    link-external-icon: true
+    citations-hover: true
+    footnotes-hover: true
+    crossrefs-hover: true
+    code-tools: true
+    code-fold: true
+    

@@ -1,0 +1,25 @@
+# Data uploading
+
+## About
+
+This page describes the process for transferring data from the instruments where it was collected to the project's working storage location.
+
+## Sources
+
+This project involves data from multiple sources:
+
+1. EEG data collected and initially stored on a PC.
+2. Computer task data collected and stored on a second PC.
+3. Video data collected by a camera and stored on that camera in an SD drive.
+4. Survey data collected via Qualtrics and stored on Qualtrics.
+
+## Storage
+
+All data are to be transferred to the lab's project directory on OneDrive.
+
+The organization of the data directories is as follows:
+
+`participant-ID/eeg/participant-ID_visit-1.eeg`
+`participant-ID/stroop/participant-ID_stroop-1.csv`
+`participant-ID/video/participant-ID-video.mp4`
+`participant-ID/survey/participant-ID-survey.csv`

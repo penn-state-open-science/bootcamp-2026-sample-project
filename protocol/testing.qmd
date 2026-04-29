@@ -1,0 +1,6 @@
+# Testing
+
+## About
+
+This page documents the steps researchers must take to collect data during a testing session.
+

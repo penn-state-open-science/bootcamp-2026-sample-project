@@ -1,0 +1,177 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "My Excellent Project",
+    "section": "",
+    "text": "About\nWelcome to the sample project protocol.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>index</span>"
+    ]
+  },
+  {
+    "objectID": "contacting.html",
+    "href": "contacting.html",
+    "title": "Contacting",
+    "section": "",
+    "text": "About\nThis page describes the process recruiting staff should follow in contacting prospective research participants.",
+    "crumbs": [
+      "Recruiting",
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>Contacting</span>"
+    ]
+  },
+  {
+    "objectID": "scheduling-confirming.html",
+    "href": "scheduling-confirming.html",
+    "title": "Scheduling",
+    "section": "",
+    "text": "About\nThis page describes the process for scheduling participants.",
+    "crumbs": [
+      "Recruiting",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Scheduling</span>"
+    ]
+  },
+  {
+    "objectID": "scheduling-confirming.html#scheduling",
+    "href": "scheduling-confirming.html#scheduling",
+    "title": "Scheduling",
+    "section": "Scheduling",
+    "text": "Scheduling",
+    "crumbs": [
+      "Recruiting",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Scheduling</span>"
+    ]
+  },
+  {
+    "objectID": "scheduling-confirming.html#confirming",
+    "href": "scheduling-confirming.html#confirming",
+    "title": "Scheduling",
+    "section": "Confirming",
+    "text": "Confirming",
+    "crumbs": [
+      "Recruiting",
+      "<span class='chapter-number'>3</span>  <span class='chapter-title'>Scheduling</span>"
+    ]
+  },
+  {
+    "objectID": "arrival.html",
+    "href": "arrival.html",
+    "title": "Arrival",
+    "section": "",
+    "text": "About\nThis page documents the procedures that a researcher must follow when a research participant arrives at the lab.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>4</span>  <span class='chapter-title'>Arrival</span>"
+    ]
+  },
+  {
+    "objectID": "consent.html",
+    "href": "consent.html",
+    "title": "",
+    "section": "",
+    "text": "Visitconsent.html Code",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>consent.html</span>"
+    ]
+  },
+  {
+    "objectID": "testing.html",
+    "href": "testing.html",
+    "title": "Testing",
+    "section": "",
+    "text": "About\nThis page documents the steps researchers must take to collect data during a testing session.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>6</span>  <span class='chapter-title'>Testing</span>"
+    ]
+  },
+  {
+    "objectID": "debrief.html",
+    "href": "debrief.html",
+    "title": "Debrief",
+    "section": "",
+    "text": "About\nThis section describes the steps that researchers must take in debriefing research participants after a study has ended.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>7</span>  <span class='chapter-title'>Debrief</span>"
+    ]
+  },
+  {
+    "objectID": "uploading.html",
+    "href": "uploading.html",
+    "title": "Data uploading",
+    "section": "",
+    "text": "About\nThis page describes the process for transferring data from the instruments where it was collected to the project’s working storage location.",
+    "crumbs": [
+      "Data management",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Data uploading</span>"
+    ]
+  },
+  {
+    "objectID": "uploading.html#sources",
+    "href": "uploading.html#sources",
+    "title": "Data uploading",
+    "section": "Sources",
+    "text": "Sources\nThis project involves data from multiple sources:\n\nEEG data collected and initially stored on a PC.\nComputer task data collected and stored on a second PC.\nVideo data collected by a camera and stored on that camera in an SD drive.\nSurvey data collected via Qualtrics and stored on Qualtrics.",
+    "crumbs": [
+      "Data management",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Data uploading</span>"
+    ]
+  },
+  {
+    "objectID": "uploading.html#storage",
+    "href": "uploading.html#storage",
+    "title": "Data uploading",
+    "section": "Storage",
+    "text": "Storage\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\nparticipant-ID/eeg/participant-ID_visit-1.eeg participant-ID/stroop/participant-ID_stroop-1.csv participant-ID/video/participant-ID-video.mp4 participant-ID/survey/participant-ID-survey.csv",
+    "crumbs": [
+      "Data management",
+      "<span class='chapter-number'>8</span>  <span class='chapter-title'>Data uploading</span>"
+    ]
+  },
+  {
+    "objectID": "cleaning.html",
+    "href": "cleaning.html",
+    "title": "Data Cleaning",
+    "section": "",
+    "text": "About\nThis page documents the process for cleaning raw data.",
+    "crumbs": [
+      "Data management",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Data Cleaning</span>"
+    ]
+  },
+  {
+    "objectID": "resources.html",
+    "href": "resources.html",
+    "title": "Resources",
+    "section": "",
+    "text": "About\nThis page describes the resources used in creating this protocol.",
+    "crumbs": [
+      "More",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  },
+  {
+    "objectID": "resources.html#packages",
+    "href": "resources.html#packages",
+    "title": "Resources",
+    "section": "Packages",
+    "text": "Packages\n\n\nWe used R v. 4.5.3 (R Core Team, 2026) and the following R packages: rmarkdown v. 2.31 (Allaire et al., 2026; Xie, Allaire, & Grolemund, 2018; Xie, Dervieux, & Riederer, 2020).",
+    "crumbs": [
+      "More",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  },
+  {
+    "objectID": "resources.html#references",
+    "href": "resources.html#references",
+    "title": "Resources",
+    "section": "References",
+    "text": "References\n\n\n\n\n\n\nAllaire, J., Xie, Y., Dervieux, C., McPherson, J., Luraschi, J., Ushey, K., … Iannone, R. (2026). rmarkdown: Dynamic documents for r. Retrieved from https://github.com/rstudio/rmarkdown\n\n\nR Core Team. (2026). R: A language and environment for statistical computing. Vienna, Austria: R Foundation for Statistical Computing. Retrieved from https://www.R-project.org/\n\n\nXie, Y., Allaire, J. J., & Grolemund, G. (2018). R markdown: The definitive guide. Boca Raton, Florida: Chapman; Hall/CRC. Retrieved from https://yihui.org/rmarkdown/\n\n\nXie, Y., Dervieux, C., & Riederer, E. (2020). R markdown cookbook. Boca Raton, Florida: Chapman; Hall/CRC. Retrieved from https://yihui.org/rmarkdown-cookbook",
+    "crumbs": [
+      "More",
+      "<span class='chapter-number'>10</span>  <span class='chapter-title'>Resources</span>"
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+# Data Cleaning
+
+## About
+
+This page documents the process for cleaning raw data.

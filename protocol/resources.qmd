@@ -1,5 +1,15 @@
----
-title: "resources"
-format: html
----
+# Resources
+
+## About
+
+This page describes the resources used in creating this protocol.
+
+## Packages
+
+```{r}
+#| echo: false
+grateful::cite_packages(output = "paragraph", out.dir = "include/bib")
+```
+
+## References
 
