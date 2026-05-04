@@ -2,11 +2,21 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "My Excellent Project",
+    "title": "My Excellent Project: Protocol",
     "section": "",
-    "text": "About\nWelcome to the sample project protocol.",
+    "text": "Home",
     "crumbs": [
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>index</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Home</span>"
+    ]
+  },
+  {
+    "objectID": "index.html#about",
+    "href": "index.html#about",
+    "title": "My Excellent Project: Protocol",
+    "section": "About",
+    "text": "About\nWelcome to the sample project protocol.\nSeparate sections describe Recruiting, Visit-day procedures, and Data Management processes. These sections may be selected from items in the left column.",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>Home</span>"
     ]
   },
   {
@@ -76,6 +86,28 @@
     ]
   },
   {
+    "objectID": "consent.html#documents",
+    "href": "consent.html#documents",
+    "title": "Consent",
+    "section": "Documents",
+    "text": "Documents\nA PDF format copy of the consent form may be found here.\nPaper copies of blank consent forms may be found in the file drawer in Room 222, Einstein Building.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
+    ]
+  },
+  {
+    "objectID": "consent.html#procedure",
+    "href": "consent.html#procedure",
+    "title": "Consent",
+    "section": "Procedure",
+    "text": "Procedure\nResearcher says:\n\nWelcome to the really awesome study.",
+    "crumbs": [
+      "Visit",
+      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
+    ]
+  },
+  {
     "objectID": "testing.html",
     "href": "testing.html",
     "title": "Testing",
@@ -124,7 +156,7 @@
     "href": "uploading.html#storage",
     "title": "Data uploading",
     "section": "Storage",
-    "text": "Storage\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\n\n\nCode\ntwee(\"../data\")\n\n\n-- databases\n-- derivatives\n-- raw_data\n   |__participant-1\n      |__eeg\n         |__participant-1_visit-1.eeg\n      |__stroop\n         |__participant-1_visit-1.csv\n      |__survey\n         |__participant-1-visit-1.qsf\n      |__video\n         |__participant-1_visit-1.mp4\n   |__participant-2\n      |__eeg\n      |__stroop\n      |__survey\n      |__video",
+    "text": "Storage\n\n\n\n\n\n\nImportant\n\n\n\nIf your project is funded by the National Institutes of Health (NIH), the National Science Foundation (NSF), or another sponsor that requires you to submit a Data Management and Sharing Plan (DMSP), you must follow the provisions of that plan with regard to where and how your data are stored.\n\n\nAll data are to be transferred to the lab’s project directory on OneDrive.\nThe organization of the data directories is as follows:\n\n\nCode\ntwee(\"../data\")\n\n\n-- databases\n-- derivatives\n-- raw_data\n   |__by_measure\n      |__eeg\n         |__participant-1_visit-1.eeg\n         |__participant-1_visit-2.eeg\n         |__participant-2_visit-1.eeg\n         |__participant-2_visit-2.eeg\n      |__stroop\n         |__participant-1_visit-1.csv\n         |__participant-1_visit-2.csv\n         |__participant-2_visit-1.csv\n         |__participant-2_visit-2.csv\n      |__survey\n         |__participant-1_visit-1.csv\n         |__participant-1_visit-2.csv\n         |__participant-2_visit-1.csv\n         |__participant-2_visit-2.csv\n      |__video\n         |__participant-1_visit-1.mp4\n         |__participant-1_visit-2.mp4\n         |__participant-2_visit-1.mp4\n         |__participant-2_visit-2.mp4\n   |__by_participant\n      |__participant_001\n         |__stroop\n            |__participant-001_visit-1.csv\n         |__survey\n            |__participant-001_visit-1.csv\n      |__participant_002\n         |__stroop\n            |__participant-002_visit-1.csv\n         |__survey\n            |__participant-002_visit-1.csv\n      |__participant_003\n         |__stroop\n            |__participant-003_visit-1.csv\n         |__survey\n            |__participant-003_visit-1.csv\n      |__participant_004\n         |__stroop\n            |__participant-004_visit-1.csv\n         |__survey\n            |__participant-004_visit-1.csv\n      |__participant_005\n         |__stroop\n            |__participant-005_visit-1.csv\n         |__survey\n            |__participant-005_visit-1.csv\n      |__participant_006\n         |__stroop\n            |__participant-006_visit-1.csv\n         |__survey\n            |__participant-006_visit-1.csv\n      |__participant_007\n         |__stroop\n            |__participant-007_visit-1.csv\n         |__survey\n            |__participant-007_visit-1.csv\n      |__participant_008\n         |__stroop\n            |__participant-008_visit-1.csv\n         |__survey\n            |__participant-008_visit-1.csv\n      |__participant_009\n         |__stroop\n            |__participant-009_visit-1.csv\n         |__survey\n            |__participant-009_visit-1.csv\n      |__participant_010\n         |__stroop\n            |__participant-010_visit-1.csv\n         |__survey\n            |__participant-010_visit-1.csv\n\n\nNote that data/raw_data depicts two different organizational schemes.\n\nBy-participantBy-measure\n\n\nOne depicts a by-participant pattern with two different participants and four different tasks, each of which has its own data file or files.\n\n\nCode\ntwee(\"../data/raw_data/by-participant\")\n\n\n\n\nThe other scheme depicts a by-measure scheme, where participant-specific data is nested within each measure type.\n\n\nCode\ntwee(\"../data/raw_data/by-measure\")\n\n\n\n\n\n\n\n\n\n\n\nNote\n\n\n\nThere are pros and cons to both schemes. You should use the one that makes the most sense for your project. Among the considerations are whether the data repository you have selected to share your data requires a particular scheme. For example, the Brain Imaging Data Structure (BIDS) standard requires the by-participant scheme.\n\n\n\n\n\n\n\n\nImportantFile naming\n\n\n\nNote that the sample files adopt a file naming scheme that is 1) human readable, and 2) machine readable.",
     "crumbs": [
       "Data management",
       "<span class='chapter-number'>8</span>  <span class='chapter-title'>Data uploading</span>"
@@ -133,12 +165,23 @@
   {
     "objectID": "cleaning.html",
     "href": "cleaning.html",
-    "title": "Data Cleaning",
+    "title": "Data cleaning",
     "section": "",
     "text": "About\nThis page documents the process for cleaning raw data.",
     "crumbs": [
       "Data management",
-      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Data Cleaning</span>"
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Data cleaning</span>"
+    ]
+  },
+  {
+    "objectID": "cleaning.html#by-data-type",
+    "href": "cleaning.html#by-data-type",
+    "title": "Data cleaning",
+    "section": "By data type",
+    "text": "By data type\nMany data types require their own data cleaning procedures. The section below depicts a typical scheme to organize the data cleaning steps. If the data cleaning code is embedded in this document, then the data cleaning steps can be executed when the document is rendered.\n\nStroop\n\nImport\n\n\nClean\n\n\nExport\n\n\n\nSurvey\n\nImport\n\n\nClean\n\n\nExport\n\n\n\nVideo",
+    "crumbs": [
+      "Data management",
+      "<span class='chapter-number'>9</span>  <span class='chapter-title'>Data cleaning</span>"
     ]
   },
   {
@@ -157,7 +200,7 @@
     "href": "resources.html#packages",
     "title": "Resources",
     "section": "Packages",
-    "text": "Packages\n\n\nWe used R v. 4.5.3 (R Core Team, 2026) and the following R packages: rmarkdown v. 2.31 (Allaire et al., 2026; Xie, Allaire, & Grolemund, 2018; Xie, Dervieux, & Riederer, 2020).",
+    "text": "Packages\n\n\nWe used R v. 4.6.0 (R Core Team, 2026) and the following R packages: assertthat v. 0.2.1 (Wickham, 2019), rmarkdown v. 2.31 (Allaire et al., 2026; Xie, Allaire, & Grolemund, 2018; Xie, Dervieux, & Riederer, 2020), tidyverse v. 2.0.0 (Wickham et al., 2019).",
     "crumbs": [
       "More",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Resources</span>"
@@ -168,32 +211,10 @@
     "href": "resources.html#references",
     "title": "Resources",
     "section": "References",
-    "text": "References\n\n\n\n\n\n\nAllaire, J., Xie, Y., Dervieux, C., McPherson, J., Luraschi, J., Ushey, K., … Iannone, R. (2026). rmarkdown: Dynamic documents for r. Retrieved from https://github.com/rstudio/rmarkdown\n\n\nR Core Team. (2026). R: A language and environment for statistical computing. Vienna, Austria: R Foundation for Statistical Computing. Retrieved from https://www.R-project.org/\n\n\nXie, Y., Allaire, J. J., & Grolemund, G. (2018). R markdown: The definitive guide. Boca Raton, Florida: Chapman; Hall/CRC. Retrieved from https://yihui.org/rmarkdown/\n\n\nXie, Y., Dervieux, C., & Riederer, E. (2020). R markdown cookbook. Boca Raton, Florida: Chapman; Hall/CRC. Retrieved from https://yihui.org/rmarkdown-cookbook",
+    "text": "References\n\n\n\n\n\n\nAllaire, J., Xie, Y., Dervieux, C., McPherson, J., Luraschi, J., Ushey, K., … Iannone, R. (2026). rmarkdown: Dynamic documents for r. Retrieved from https://github.com/rstudio/rmarkdown\n\n\nR Core Team. (2026). R: A language and environment for statistical computing. Vienna, Austria: R Foundation for Statistical Computing. https://doi.org/10.32614/R.manuals\n\n\nWickham, H. (2019). assertthat: Easy pre and post assertions. https://doi.org/10.32614/CRAN.package.assertthat\n\n\nWickham, H., Averick, M., Bryan, J., Chang, W., McGowan, L. D., François, R., … Yutani, H. (2019). Welcome to the tidyverse. Journal of Open Source Software, 4(43), 1686. https://doi.org/10.21105/joss.01686\n\n\nXie, Y., Allaire, J. J., & Grolemund, G. (2018). R markdown: The definitive guide. Boca Raton, Florida: Chapman; Hall/CRC. Retrieved from https://yihui.org/rmarkdown/\n\n\nXie, Y., Dervieux, C., & Riederer, E. (2020). R markdown cookbook. Boca Raton, Florida: Chapman; Hall/CRC. Retrieved from https://yihui.org/rmarkdown-cookbook",
     "crumbs": [
       "More",
       "<span class='chapter-number'>10</span>  <span class='chapter-title'>Resources</span>"
-    ]
-  },
-  {
-    "objectID": "consent.html#documents",
-    "href": "consent.html#documents",
-    "title": "Consent",
-    "section": "Documents",
-    "text": "Documents\nA PDF format copy of the consent form may be found here.\nPaper copies of blank consent forms may be found in the file drawer in Room 222, Einstein Building.",
-    "crumbs": [
-      "Visit",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
-    ]
-  },
-  {
-    "objectID": "consent.html#procedure",
-    "href": "consent.html#procedure",
-    "title": "Consent",
-    "section": "Procedure",
-    "text": "Procedure\nResearcher says:\n\nWelcome to the really awesome study.",
-    "crumbs": [
-      "Visit",
-      "<span class='chapter-number'>5</span>  <span class='chapter-title'>Consent</span>"
     ]
   }
 ]

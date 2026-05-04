@@ -1,0 +1,6 @@
+# Visualizing
+
+## About
+
+This page documents visualization of the sample project data.
+

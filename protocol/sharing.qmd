@@ -1,0 +1,11 @@
+# Sharing
+
+## About
+
+This page documents the project's data sharing plans and procedures.
+
+## Submitted Plan
+
+We submitted the following document as part of the grant proposal to the NIH that funds this work:
+
+{{< include _dmsp.qmd >}}

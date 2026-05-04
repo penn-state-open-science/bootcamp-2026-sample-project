@@ -7,7 +7,6 @@
 source("../code/R/twee.R")
 ```
 
-
 ## About
 
 This page describes the process for transferring data from the instruments where it was collected to the project's working storage location.
@@ -23,6 +22,12 @@ This project involves data from multiple sources:
 
 ## Storage
 
+::: {.callout-important}
+
+If your project is funded by the National Institutes of Health (NIH), the National Science Foundation (NSF), or another sponsor that requires you to submit a Data Management and Sharing Plan (DMSP), you *must* follow the provisions of that plan with regard to where and how your data are stored.
+
+:::
+
 All data are to be transferred to the lab's project directory on OneDrive.
 
 The organization of the [data directories](../data) is as follows:
@@ -32,3 +37,36 @@ The organization of the [data directories](../data) is as follows:
 twee("../data")
 ```
 
+Note that `data/raw_data` depicts two different organizational schemes. 
+
+::: {.panel-tabset}
+### By-participant
+
+One depicts a `by-participant` pattern with two different participants and four different tasks, each of which has its own data file or files.
+
+```{r}
+twee("../data/raw_data/by-participant")
+```
+
+### By-measure
+
+The other scheme depicts a `by-measure` scheme, where participant-specific data is nested within each measure type.
+
+```{r}
+twee("../data/raw_data/by-measure")
+```
+
+:::
+
+::: {.callout-note}
+There are pros and cons to both schemes. 
+You should use the one that makes the most sense for your project. 
+Among the considerations are whether the data repository you have selected to share your data requires a particular scheme.
+For example, the [Brain Imaging Data Structure (BIDS) standard](https://bids.neuroimaging.io/) requires the `by-participant` scheme.
+:::
+
+::: {.callout-important}
+## File naming
+
+Note that the sample files adopt a file naming scheme that is 1) human readable, and 2) machine readable.
+:::

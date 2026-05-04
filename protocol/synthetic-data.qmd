@@ -1,0 +1,44 @@
+# Create synthetic data
+
+## About
+
+This page documents the generation of synthetic data.
+
+::: {.callout-important}
+It is a great idea to generate synthetic data as part of designing and testing your data processing and analysis workflows.
+
+:::
+
+## Set up
+
+Source the simulation functions.
+
+```{r}
+source("protocol/code/R/simulate_survey_data.R")
+source("protocol/code/R/simulate_stroop_data.R")
+```
+
+Let's simulate survey data for *n*=10 participants.
+
+```{r}
+participant_ids <- stringr::str_pad(1:10, width = 3, side = "left", pad = "0")
+```
+
+::: {.callout-important}
+Note that we "zero-pad" the participant ID numbers.
+This means that the file names line up neatly when we list files in a data directory.
+It also means that it's easier to extract the participant ids in a script because they are all the same length.
+
+:::
+
+## Survey data
+
+```{r}
+purrr::map(participant_ids, simulate_survey_data, save_data = TRUE)
+```
+
+## Stroop data
+
+```{r}
+purrr::map(participant_ids, simulate_stroop_data, save_data = TRUE)
+```

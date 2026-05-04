@@ -7,6 +7,9 @@ book:
   author: ["Rick Gilmore", "Alaina Pearce"]
   chapters:
     - index.qmd
+    - part: Planning
+      chapters:
+      - synthetic-data.qmd
     - part: Recruiting
       chapters:
       - contacting.qmd
@@ -21,6 +24,7 @@ book:
       chapters:
       - uploading.qmd
       - cleaning.qmd
+      - visualizing.qmd
     - part: More
       chapters:
       - resources.qmd

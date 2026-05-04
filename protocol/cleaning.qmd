@@ -1,5 +1,31 @@
-# Data Cleaning
+# Data cleaning
 
 ## About
 
 This page documents the process for cleaning raw data.
+
+## By data type
+
+Many data types require their own data cleaning procedures.
+The section below depicts a typical scheme to organize the data cleaning steps.
+If the data cleaning code is embedded in this document, then the data cleaning steps can be executed when the document is rendered.
+
+### Stroop
+
+#### Import
+
+#### Clean
+
+#### Export
+
+### Survey
+
+#### Import
+
+#### Clean
+
+#### Export
+
+### Video
+
+
